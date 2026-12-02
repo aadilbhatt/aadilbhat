@@ -13,7 +13,7 @@
 
 I'm **Aadil Bhat**, an **Infrastructure Engineer focused on Network Security and Microsoft Azure**. I work across firewall administration, routing and switching, secure remote access, and hybrid connectivity between enterprise networks and Azure.
 
-My experience includes Cisco-to-Fortinet migration work, SD-WAN, FortiGate-to-Azure IPsec VPNs, and identity-based access using Microsoft Entra ID, SAML SSO, MFA and Conditional Access. I also use Intune and PowerShell to support endpoint security, automate administration, and troubleshoot infrastructure.
+My experience includes Cisco-to-Fortinet Data Centre migration work, SD-WAN, FortiGate-to-Azure IPsec VPNs, and identity-based access using Microsoft Entra ID, SAML SSO, MFA and Conditional Access. I also use Intune and PowerShell to support endpoint security, automate administration, and troubleshoot infrastructure.
 
 ## Focus areas
 
@@ -51,7 +51,7 @@ My experience includes Cisco-to-Fortinet migration work, SD-WAN, FortiGate-to-Az
 
 ## Certifications and credentials
 
-- Microsoft Certified: Security, Compliance, and Identity Fundamentals
+- Microsoft Certified: Security, Compliance, and Identity
 - Microsoft Certified: Azure Fundamentals
 - Microsoft Applied Skills: Identities and Access using Microsoft Entra
 - NSE 3: Fortinet FortiGate 7.6 Operator
@@ -59,8 +59,8 @@ My experience includes Cisco-to-Fortinet migration work, SD-WAN, FortiGate-to-Az
 <details>
 <summary>Education</summary>
 
-- **M.Sc. in Information Security**, Indira Gandhi National Open University (IGNOU)
-- **Bachelor of Computer Applications (BCA)**, University of Kashmir
+- **M.Sc. in Information Security**
+- **Bachelor of Computer Applications (BCA)**
 
 </details>
 
