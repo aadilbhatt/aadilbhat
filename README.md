@@ -11,7 +11,7 @@
 
 ## About me
 
-I'm **Aadil Bhat**, an **Infrastructure Engineer with 6+ years of experience** in network security, routing and switching, and enterprise IT operations. Based in Srinagar, India, I currently work as an **Infrastructure Engineer L2 at BQE Software Inc.**
+I'm **Aadil Bhat**, an **Infrastructure Engineer focused on Network Security and Cloud**. My experience spans network security, routing and switching, and enterprise IT operations.
 
 My hands-on experience includes Fortinet infrastructure, SD-WAN, FortiGate-to-Azure IPsec connectivity, and secure remote access using Microsoft Entra ID, SAML SSO and MFA. I also work with Intune, Windows Server, Active Directory and Microsoft 365, and use PowerShell to automate administration and diagnostics.
 
@@ -33,9 +33,9 @@ My hands-on experience includes Fortinet infrastructure, SD-WAN, FortiGate-to-Az
 ## Experience highlights
 
 - **Cisco-to-Fortinet migration:** Led the work from proof of concept and network design through configuration and deployment using FortiGate 200F, FortiSwitch and FortiAP.
-- **Secure access for 300+ employees:** Designed and administered SSL VPN access integrated with Microsoft Entra ID, SAML SSO and MFA.
+- **Secure remote access:** Designed and administered SSL VPN access integrated with Microsoft Entra ID, SAML SSO and MFA.
 - **SD-WAN and hybrid connectivity:** Configured policy-based and application-based routing, internet-link load balancing, and IPsec VPN connectivity between FortiGate and Microsoft Azure.
-- **200+ test and validation VMs:** Manage provisioning, lifecycle operations and troubleshooting, alongside PowerShell scripts for routine administration and diagnostic data collection.
+- **Virtual infrastructure and automation:** Manage provisioning, lifecycle operations and troubleshooting, alongside PowerShell scripts for routine administration and diagnostic data collection.
 
 ## Tools and topics
 
@@ -56,18 +56,10 @@ My hands-on experience includes Fortinet infrastructure, SD-WAN, FortiGate-to-Az
 - NSE 3: Fortinet FortiGate 7.6 Operator
 
 <details>
-<summary>Career and education</summary>
+<summary>Education</summary>
 
-### Professional experience
-
-- **Infrastructure Engineer L2**, BQE Software Inc. — Nov 2021–Present
-- **Network Technician (Freelance)**, Self-Employed — Sep 2020–Oct 2021
-- **Network Engineer**, FutureSoft Solutions Pvt. Ltd. — Aug 2019–Aug 2020
-
-### Education
-
-- **M.Sc. in Information Security**, Indira Gandhi National Open University (IGNOU) — Sep 2026
-- **Bachelor of Computer Applications (BCA)**, University of Kashmir — Nov 2018
+- **M.Sc. in Information Security**, Indira Gandhi National Open University (IGNOU)
+- **Bachelor of Computer Applications (BCA)**, University of Kashmir
 
 </details>
 
