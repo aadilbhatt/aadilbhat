@@ -1,24 +1,36 @@
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:9900CC,100:009999&height=180&section=header&text=Aadil%20Bhat&fontSize=45&fontColor=00D4FF&fontAlignY=35&desc=Networking%20%7C%20Infrastructure%20%7C%20Automation&descSize=18&descAlignY=60)
+<p align="center">
+  <img src="assets/header.png" width="100%" alt="Aadil Bhat - Infrastructure Engineer - Network Security and Cloud" />
+</p><p align="center">
+  <a href="#about-me">About</a> &nbsp; / &nbsp;
+  <a href="#focus-areas">Focus</a> &nbsp; / &nbsp;
+  <a href="#tools-and-topics">Tools</a> &nbsp; / &nbsp;
+  <a href="https://github.com/aadilbhatt?tab=repositories">Repositories</a>
+</p>About me
+I'm Aadil Bhat, an Infrastructure Engineer focused on Network Security and Cloud.
 
-<h2 align="center">Hey, I'm Aadil 👋</h2>
+My interests include secure connectivity, practical automation, and clear operational documentation. I like making infrastructure easier to manage, troubleshoot, and maintain.
+Focus areas
+<table>
+  <tr>
+    <th align="left" width="33%">Network security</th>
+    <th align="left" width="33%">Cloud infrastructure</th>
+    <th align="left" width="33%">Automation</th>
+  </tr>
+  <tr>
+    <td valign="top">Firewalls, network segmentation, routing, and VPN connectivity.</td>
+    <td valign="top">Secure connectivity, infrastructure operations, and access controls.</td>
+    <td valign="top">Scripts, repeatable administration, and configuration workflows.</td>
+  </tr>
+</table>Tools and topics
+Area	Tools and interests
+Network and security	<code>Fortinet</code> · <code>MikroTik</code> · <code>BGP</code> · <code>VPN</code>
+Scripting and administration	<code>PowerShell</code> · <code>Automation</code> · <code>Configuration workflows</code>
+Infrastructure operations	<code>Cloud connectivity</code> · <code>Backups</code> · <code>Documentation</code>
 
----
 
-### `> whoami`
-
-```yaml
-name: Aadil Bhat
-role: Your job title
-focus: Your main interests
-tools: Your favourite tools
-learning: What you are currently learning
-```
-
-### Projects
-
-- **Project one** — Describe what you built.
-- **Project two** — Describe what you automated.
-
-### Connect
-
-Add your website or LinkedIn link here.
+How I approach infrastructure
+- Keep configurations and operational notes clear.
+- Automate repetitive administration where it saves effort.
+- Consider security, service continuity, and recovery when planning changes.
+Connect on GitHub
+Explore my repositories · Visit my profile
