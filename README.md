@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/azure-hub-spoke.png" width="100%" alt="Aadil Bhat - Infrastructure Engineer - Network Security and Cloud, with an illustrative Azure hub-and-spoke architecture" />
+  <img src="assets/network-security-azure.png" width="100%" alt="Aadil Bhat - Infrastructure Engineer - Network Security and Azure" />
 </p>
 
 <p align="center">
@@ -11,42 +11,43 @@
 
 ## About me
 
-I'm **Aadil Bhat**, an **Infrastructure Engineer focused on Network Security and Cloud**. My experience spans network security, routing and switching, and enterprise IT operations.
+I'm **Aadil Bhat**, an **Infrastructure Engineer focused on Network Security and Microsoft Azure**. I work across firewall administration, routing and switching, secure remote access, and hybrid connectivity between enterprise networks and Azure.
 
-My hands-on experience includes Fortinet infrastructure, SD-WAN, FortiGate-to-Azure IPsec connectivity, and secure remote access using Microsoft Entra ID, SAML SSO and MFA. I also work with Intune, Windows Server, Active Directory and Microsoft 365, and use PowerShell to automate administration and diagnostics.
+My experience includes Cisco-to-Fortinet migration work, SD-WAN, FortiGate-to-Azure IPsec VPNs, and identity-based access using Microsoft Entra ID, SAML SSO, MFA and Conditional Access. I also use Intune and PowerShell to support endpoint security, automate administration, and troubleshoot infrastructure.
 
 ## Focus areas
 
 <table>
   <tr>
-    <th align="left" width="33%">Network security and hybrid connectivity</th>
-    <th align="left" width="33%">Identity and endpoint management</th>
-    <th align="left" width="33%">Infrastructure and automation</th>
+    <th align="left" width="33%">Network security</th>
+    <th align="left" width="33%">Microsoft Azure and hybrid connectivity</th>
+    <th align="left" width="33%">Identity, endpoints and automation</th>
   </tr>
   <tr>
-    <td valign="top">Fortinet migrations, SD-WAN, routing, link load balancing, IPsec and SSL VPNs, and FortiGate-to-Azure connectivity.</td>
-    <td valign="top">Entra ID, SAML SSO, MFA, Conditional Access, and Intune enrolment, compliance, application deployment and endpoint security.</td>
-    <td valign="top">Windows Server, Active Directory, Microsoft 365, VM lifecycle management, PowerShell automation, and L2/L3 troubleshooting.</td>
+    <td valign="top">Fortinet firewalls, SD-WAN, routing, network segmentation, IPsec and SSL VPNs, and traffic troubleshooting.</td>
+    <td valign="top">FortiGate-to-Azure IPsec VPNs, Azure networking, Network Security Groups, and secure access with Microsoft Entra ID.</td>
+    <td valign="top">SAML SSO, MFA, Conditional Access, Intune compliance and endpoint security, and PowerShell automation.</td>
   </tr>
 </table>
 
 ## Experience highlights
 
-- **Cisco-to-Fortinet migration:** Led the work from proof of concept and network design through configuration and deployment using FortiGate 200F, FortiSwitch and FortiAP.
-- **Secure remote access:** Designed and administered SSL VPN access integrated with Microsoft Entra ID, SAML SSO and MFA.
-- **SD-WAN and hybrid connectivity:** Configured policy-based and application-based routing, internet-link load balancing, and IPsec VPN connectivity between FortiGate and Microsoft Azure.
-- **Virtual infrastructure and automation:** Manage provisioning, lifecycle operations and troubleshooting, alongside PowerShell scripts for routine administration and diagnostic data collection.
+- **Azure hybrid connectivity:** Configured IPsec VPN connectivity between FortiGate and Microsoft Azure to securely connect enterprise and cloud networks.
+- **Network security migration:** Led the Cisco-to-Fortinet migration from proof of concept and network design through configuration and deployment using FortiGate, FortiSwitch and FortiAP.
+- **SD-WAN and routing:** Configured policy-based and application-based routing and load balancing across internet links.
+- **Identity-based remote access:** Designed and administered SSL VPN access integrated with Microsoft Entra ID, SAML SSO and MFA.
+- **Endpoint security and automation:** Administer Intune compliance, application deployment and endpoint security policies, and develop PowerShell scripts for administration and diagnostics.
 
 ## Tools and topics
 
 | Area | Technologies and experience |
 | :--- | :--- |
 | Networking and firewalls | FortiGate 200F, FortiSwitch, FortiAP, SD-WAN, policy-based routing, TCP/IP, LAN/WLAN, routing and switching, IPsec VPN, SSL VPN, Wireshark |
+| Microsoft Azure and hybrid networking | Azure Networking, Azure Compute, Network Security Groups (NSGs), FortiGate-to-Azure IPsec VPN connectivity |
 | Identity and access | Microsoft Entra ID, IAM, RBAC, SAML, SSO, MFA, Conditional Access |
 | Endpoint management | Microsoft Intune, MDM, compliance policies, application deployment, endpoint security baselines, EDR, Action1 patch management |
 | Systems and automation | Windows Server, Active Directory, DNS, DHCP, IIS, Microsoft 365, PowerShell, VM provisioning and lifecycle management |
-| Azure fundamentals | Foundational knowledge of Azure Compute, Azure Networking and Network Security Groups (NSGs) |
-| Security operations and support | Basic SIEM monitoring and alert triage, EDR alert review, incident investigation, SSL certificates, ITSM and root cause analysis |
+| Security operations and support | SIEM monitoring and alert triage, EDR alert review, incident investigation, SSL certificates, ITSM and root cause analysis |
 
 ## Certifications and credentials
 
