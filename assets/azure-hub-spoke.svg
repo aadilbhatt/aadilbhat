@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="450" viewBox="0 0 1400 450" role="img" aria-labelledby="title desc">
+<title id="title">Aadil Bhat - Infrastructure Engineer - Network Security and Cloud</title>
+<desc id="desc">Illustrative Azure hub-and-spoke topology. Application and data spoke virtual networks connect to a hub virtual network through VNet peering. The hub contains Azure Firewall and VPN Gateway in separate dedicated subnets. On-premises connects to VPN Gateway through site-to-site IPsec VPN.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1C30"/><stop offset="1" stop-color="#101B2A"/></linearGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" stroke="#5989AF" stroke-opacity=".09" fill="none"/></pattern>
+</defs>
+<rect width="1400" height="450" rx="18" fill="url(#bg)"/>
+<rect width="1400" height="450" rx="18" fill="url(#grid)"/>
+<rect x="30" y="43" width="5" height="359" rx="2" fill="#F0BD77"/>
+<path d="M640 45V405" stroke="#294157" stroke-opacity=".65"/>
+<g font-family="Arial, Helvetica, sans-serif">
+ <text x="66" y="83" font-size="16" fill="#F0BD77" font-weight="700" letter-spacing="2.5">NETWORK SECURITY AND CLOUD</text>
+ <text x="62" y="183" font-size="86" font-weight="700" fill="#F0F6FF" letter-spacing="-2">Aadil Bhat</text>
+ <text x="66" y="245" font-size="34" fill="#E0ECF8">Infrastructure Engineer</text>
+ <text x="66" y="290" font-size="30" fill="#71C7F3">Network Security and Cloud</text>
+ <path d="M66 334H569" stroke="#35536D"/>
+ <text x="66" y="386" font-size="19" fill="#A4B9CB" font-family="Consolas, monospace">github.com/aadilbhatt</text>
+ <text x="1027" y="52" font-size="24" fill="#7FD0FF" text-anchor="middle" font-weight="700" letter-spacing="1">AZURE HUB AND SPOKE</text>
+</g>
+<g fill="none" stroke="#65CFE8" stroke-width="2.2">
+ <path d="M877 129H895V240H910"/>
+ <path d="M1170 129H1155V240H1140"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif">
+ <rect x="665" y="88" width="212" height="82" rx="10" fill="#132E45" stroke="#388FC4" stroke-width="1.5"/>
+ <rect x="1170" y="88" width="212" height="82" rx="10" fill="#132E45" stroke="#388FC4" stroke-width="1.5"/>
+ 
+ <text x="771" y="121" text-anchor="middle" font-size="21" fill="#EDF7FF" font-weight="700">App Spoke VNet</text>
+ <text x="688" y="150" font-size="17" fill="#9DC4DE">Workload subnet</text>
+ <text x="1276" y="121" text-anchor="middle" font-size="21" fill="#EDF7FF" font-weight="700">Data Spoke VNet</text>
+ <text x="1193" y="150" font-size="17" fill="#9DC4DE">Workload subnet</text>
+ <text x="698" y="202" font-size="17" fill="#8DDDF1">VNet peering</text>
+ <text x="1220" y="202" font-size="17" fill="#8DDDF1">VNet peering</text>
+ <rect x="910" y="207" width="230" height="164" rx="12" fill="#10283D" stroke="#5FBCEE" stroke-width="2"/>
+ <text x="1025" y="233" text-anchor="middle" font-size="21" font-weight="700" fill="#DDF3FF">Hub VNet</text>
+ <rect x="925" y="246" width="200" height="43" rx="6" fill="#173B54" stroke="#37647E"/>
+ <text x="1025" y="265" text-anchor="middle" font-size="19" fill="#E1F3FF">Azure Firewall</text>
+ <text x="1025" y="282" text-anchor="middle" font-size="14" fill="#A1C2D7">AzureFirewallSubnet</text>
+ <rect x="925" y="301" width="200" height="43" rx="6" fill="#173B54" stroke="#37647E"/>
+ <text x="1025" y="320" text-anchor="middle" font-size="19" fill="#E1F3FF">VPN Gateway</text>
+ <text x="1025" y="337" text-anchor="middle" font-size="14" fill="#A1C2D7">GatewaySubnet</text>
+ <path d="M925 323H892V389H863" stroke="#F0BD77" stroke-width="2.2" stroke-dasharray="6 5" fill="none"/>
+ <circle cx="925" cy="323" r="3.2" fill="#F0BD77"/>
+ <text x="670" y="337" font-size="17" fill="#E6BE89">Site-to-site IPsec VPN</text>
+ <rect x="683" y="363" width="180" height="55" rx="8" fill="#223044" stroke="#80705D"/>
+ <text x="773" y="397" text-anchor="middle" font-size="20" fill="#E2D5C4" font-weight="700">On-premises</text>
+ <text x="1027" y="417" text-anchor="middle" font-size="15" fill="#829FB7">Illustrative Azure hub-and-spoke topology</text>
+</g>
+</svg>

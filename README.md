@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.png" width="100%" alt="Aadil Bhat - Infrastructure Engineer - Network Security and Cloud" />
+  <img src="assets/azure-hub-spoke.png" width="100%" alt="Aadil Bhat - Infrastructure Engineer - Network Security and Cloud, with an illustrative Azure hub-and-spoke architecture" />
 </p>
 
 <p align="center">
